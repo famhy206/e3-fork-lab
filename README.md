@@ -1,2 +1,3 @@
 # e3-fork-lab
-E3 fork-lab (agent profile lab)
+
+Public lab repo owned by famhy206.
